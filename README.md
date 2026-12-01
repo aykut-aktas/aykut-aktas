@@ -127,7 +127,7 @@ I regularly share my experiences and technical knowledge on **[Medium](https://m
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aykut-aktas-covergo&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=aykut-aktas&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views" />
   
   ⭐️ *Thanks for visiting! Let's connect and build amazing things together.* ⭐️
 </div>
