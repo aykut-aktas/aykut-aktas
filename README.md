@@ -83,7 +83,7 @@ With **+13 years** of experience in the software development lifecycle, I specia
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aykut-aktas&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+   <img src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
 
 ---
@@ -119,7 +119,9 @@ I regularly share my experiences and technical knowledge on **[Medium](https://m
 **Gitpod** - Experimental browser-based development environment:
 
 <div align="center">
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
+  <a href="https://gitpod.io/#https://github.com/badges/shields">
+    <img src="https://gitpod.io/button/open-in-gitpod.svg" alt="Open in Gitpod" />
+  </a>
 </div>
 
 ---
