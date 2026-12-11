@@ -119,9 +119,7 @@ I regularly share my experiences and technical knowledge on **[Medium](https://m
 **Gitpod** - Experimental browser-based development environment:
 
 <div align="center">
-  <a href="https://gitpod.io/#https://github.com/badges/shields">
-    <img src="https://gitpod.io/button/open-in-gitpod.svg" alt="Open in Gitpod" />
-  </a>
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
 
 ---
